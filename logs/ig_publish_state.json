@@ -1258,10 +1258,10 @@
       "timestamp": "2026-11-29T03:16:03.279173+00:00"
     },
     "20261129:4": {
-      "ok": false,
-      "external_id": null,
-      "error": "max attempts exhausted: publish_container: code=4 subcode=2207051 Application request limit reached",
-      "timestamp": "2026-11-29T04:01:24.526894+00:00"
+      "ok": true,
+      "external_id": "18125740715516479",
+      "via_cross_check": true,
+      "timestamp": "2026-11-29T04:15:54.537451+00:00"
     }
   },
   "meta": {
