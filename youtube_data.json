@@ -1,17 +1,28 @@
 {
-  "fetched_at_utc": "2026-11-29T14:59:38Z",
-  "fetched_at_mnt": "2026-11-29T22:59:41+0800",
+  "fetched_at_utc": "2026-11-29T22:27:10Z",
+  "fetched_at_mnt": "2026-11-30T06:27:21+0800",
   "channels_processed": 6,
-  "videos_total": 36,
-  "videos_filtered_short": 51,
+  "videos_total": 37,
+  "videos_filtered_short": 50,
   "videos_filtered_denied": 0,
   "videos_filtered_no_duration": 3,
-  "errors": [
-    "title_mn gemini-2.5-flash: HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:",
-    "title_mn gemini-2.5-flash-lite: HTTPError: 404 Client Error: Not Found for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-lite:gener"
-  ],
-  "elapsed_seconds": 2.56,
+  "errors": [],
+  "elapsed_seconds": 10.51,
   "videos": [
+    {
+      "id": "6y4u_nRE-9A",
+      "title": "Upcoming Holiday Box Office, Leadership In Time of AI",
+      "description": "The news doesn’t stop when markets close. Hosts David Gura, Christina Ruffini and Lisa Mateo bring clarity, context and a bit of humor to the weekend’s biggest headlines, LIVE from New York. Joined by Investopedia Editor-in-Chief & People, Inc. Chief Business Editor Caleb Silver, General Catalyst Chairman & Managing Director Ken Chenault, “The Meaning of Your Life” Author Arthur Brooks, Writer & Photographer Alexandra Marvar, International Rescue Committee CEO David Miliband, 7th Generation Beam Family Master Distiller Fred Noe III and 8th Generation Beam Family Master Distiller Freddie Noe IV, Baked By Melissa Founder Melissa Ben-Ishay.\n--------\nMore on Bloomberg Television and Markets\n \nLike this video? Subscribe and turn on notifications so you don't miss any videos from Bloomberg Markets & Finance: https://tinyurl.com/ysu5b8a9\nVisit http://www.bloomberg.com for business news & analysis, up-to-the-minute market data, features, profiles and more.\n \nConnect with Bloomberg Television on:\nX: https://twitter.com/BloombergTV\nFacebook: https://www.facebook.com/BloombergTelevision\nInstagram: https://www.instagram.com/bloombergtv/\n \nConnect with Bloomberg Business on:\nX: https://twitter.com/business\nFacebook: https://www.facebook.com/bloombergbusiness\nInstagram: https://www.instagram.com/bloombergbusiness/\nTikTok: https://www.tiktok.com/@bloombergbusiness?lang=en\nReddit: https://www.reddit.com/r/bloomberg/\nLinkedIn: https://www.linkedin.com/company/bloomberg-news/\n \nMore from Bloomberg:\nBloomberg Radio: https://twitter.com/BloombergRadio\n\nBloomberg Surveillance: https://twitter.com/bsurveillance\nBloomberg Politics: https://twitter.com/bpolitics\nBloomberg Originals: https://twitter.com/bbgoriginals\n \nWatch more on YouTube:\nBloomberg Technology: https://www.youtube.com/@BloombergTechnology\nBloomberg Originals: https://www.youtube.com/@business\nBloomberg Quicktake: https://www.youtube.com/@BloombergQuicktake\nBloomberg Espanol: https://www.youtube.com/@bloomberg_espanol\nBloomberg Podcasts: https://www.youtube.com/@BloombergPodcasts",
+      "channel_id": "UCIALMKvObZNtJ6AmdCLP7Lg",
+      "channel_title": "Bloomberg Television",
+      "published_at": "2026-11-29T17:38:04+00:00",
+      "thumbnail_url": "https://i3.ytimg.com/vi/6y4u_nRE-9A/hqdefault.jpg",
+      "watch_url": "https://www.youtube.com/watch?v=6y4u_nRE-9A",
+      "duration_seconds": 5836,
+      "duration_iso": "PT1H37M16S",
+      "mongolia_relevant": false,
+      "title_mn": "Амралтын кино орлого, AI-ийн эрин дэх удирдлага"
+    },
     {
       "id": "ELzlG4pjHAc",
       "title": "Baked by Melissa Expands Beyond the Bakery",
@@ -23,7 +34,8 @@
       "watch_url": "https://www.youtube.com/watch?v=ELzlG4pjHAc",
       "duration_seconds": 404,
       "duration_iso": "PT6M44S",
-      "mongolia_relevant": false
+      "mongolia_relevant": false,
+      "title_mn": "Baked by Melissa талхны зах зээлээс хальж өргөжиж байна"
     },
     {
       "id": "qTeWY2rqW9g",
@@ -36,7 +48,8 @@
       "watch_url": "https://www.youtube.com/watch?v=qTeWY2rqW9g",
       "duration_seconds": 628,
       "duration_iso": "PT10M28S",
-      "mongolia_relevant": false
+      "mongolia_relevant": false,
+      "title_mn": "Японы дата төвийн өсөлт эсэргүүцэлтэй тулгарлаа"
     },
     {
       "id": "G1uxDN0Fdl8",
@@ -49,7 +62,8 @@
       "watch_url": "https://www.youtube.com/watch?v=G1uxDN0Fdl8",
       "duration_seconds": 875,
       "duration_iso": "PT14M35S",
-      "mongolia_relevant": false
+      "mongolia_relevant": false,
+      "title_mn": "Үзвэр үйлчилгээний аварга компаниуд цар хүрээгээ тэлж байна"
     },
     {
       "id": "tmDCbBugrKQ",
@@ -76,7 +90,8 @@
       "watch_url": "https://www.youtube.com/watch?v=bM0Gt1AmMbw",
       "duration_seconds": 364,
       "duration_iso": "PT6M4S",
-      "mongolia_relevant": false
+      "mongolia_relevant": false,
+      "title_mn": "Scheckter: Өмнөд Африк уралдаан зохион байгуулах боломжоо алдсан нь эдийн засгийн алдагдал"
     },
     {
       "id": "dZKohph6YYs",
@@ -234,7 +249,7 @@
     },
     {
       "id": "tOmOUC0zilc",
-      "title": "Jensen Huang, Trump and the 11 Days That Rocked Nvidia | WSJ",
+      "title": "Jensen Huang, Trump and the 11 Days That Rocked Nvidia",
       "description": "Jensen Huang made a stunning return to Nvidia just 11 days after being ousted as the chipmaker’s CEO. WSJ reporters explain what happened behind the scenes—from Silicon Valley to Washington, D.C.—to bring him back. \n\n#Nvidia #JensenHuang #WSJ",
       "channel_id": "UCK7tptUDHh-RYDsdxO1-5QQ",
       "channel_title": "WSJ",
