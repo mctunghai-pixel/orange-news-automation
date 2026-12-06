@@ -1580,6 +1580,12 @@
       "external_id": "18112411229266868",
       "via_cross_check": true,
       "timestamp": "2026-12-05T08:15:56.332215+00:00"
+    },
+    "20261206:0": {
+      "ok": false,
+      "external_id": null,
+      "error": "max attempts exhausted: publish_container: code=4 subcode=2207051 Application request limit reached",
+      "timestamp": "2026-12-06T00:01:21.390739+00:00"
     }
   },
   "meta": {
