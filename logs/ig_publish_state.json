@@ -1746,8 +1746,8 @@
     "20261208:8": {
       "ok": false,
       "external_id": null,
-      "error": "create_container: code=9004 subcode=2207052 Only photo or video can be accepted as media type.",
-      "timestamp": "2026-12-08T08:01:18.570912+00:00"
+      "error": "max attempts exhausted: publish_container: code=4 subcode=2207051 Application request limit reached",
+      "timestamp": "2026-12-08T08:16:01.057964+00:00"
     }
   },
   "meta": {
