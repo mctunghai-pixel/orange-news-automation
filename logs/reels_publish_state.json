@@ -343,6 +343,10 @@
       "idx": 0,
       "kind": "market",
       "at": "10:02"
+    },
+    "err1": {
+      "at": "13:01",
+      "error": "400 Client Error: Bad Request for url: https://rupload.facebook.com/video-upload/v21.0/1541851104458028 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
     }
   }
 }
