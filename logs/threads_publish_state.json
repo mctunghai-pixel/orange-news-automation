@@ -2072,6 +2072,13 @@
       "error": null,
       "attempts": 1,
       "timestamp": "2026-12-14T04:01:15.718065+00:00"
+    },
+    "20261214:5": {
+      "ok": false,
+      "external_id": null,
+      "error": "max attempts exhausted: create_container network: HTTPSConnectionPool(host='graph.threads.net', port=443): Read timed out. (read timeout=30)",
+      "attempts": 3,
+      "timestamp": "2026-12-14T05:01:24.779137+00:00"
     }
   },
   "schema_version": 1
