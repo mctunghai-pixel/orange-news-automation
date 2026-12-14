@@ -2076,9 +2076,9 @@
     "20261214:5": {
       "ok": false,
       "external_id": null,
-      "error": "max attempts exhausted: create_container network: HTTPSConnectionPool(host='graph.threads.net', port=443): Read timed out. (read timeout=30)",
+      "error": "max attempts exhausted: create_container: HTTP 500 {\"error\":{\"message\":\"An unexpected error has occurred. Please retry your request later.\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":2,\"fbtrace_id\":\"AeNhPc1c2QVvDAaVjeFmRZx\"}}",
       "attempts": 3,
-      "timestamp": "2026-12-14T05:31:11.162233+00:00"
+      "timestamp": "2026-12-14T05:34:14.353517+00:00"
     }
   },
   "schema_version": 1
