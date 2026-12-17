@@ -5,20 +5,16 @@
     "name": "S&P 500 Index",
     "assetClass": "index",
     "currency": "USD",
-    "price": 6974.0801,
-    "change": 80.6201,
-    "changePct": 1.1695,
-    "open": 6929.5098,
-    "prevClose": 6893.46,
-    "dayHigh": 6993.77,
-    "dayLow": 6885.9102,
+    "price": 7130.8198,
+    "change": 156.7397,
+    "changePct": 2.2475,
+    "open": 7055.4702,
+    "prevClose": 6974.0801,
+    "dayHigh": 7138.02,
+    "dayLow": 7055.4702,
     "high52w": 7844.52,
     "low52w": 6316.9102,
     "history1w": [
-      {
-        "date": "2026-12-08",
-        "close": 7257.0801
-      },
       {
         "date": "2026-12-09",
         "close": 7258.0698
@@ -42,13 +38,13 @@
       {
         "date": "2026-12-16",
         "close": 6974.0801
+      },
+      {
+        "date": "2026-12-17",
+        "close": 7130.8198
       }
     ],
     "history1m": [
-      {
-        "date": "2026-11-04",
-        "close": 7688.6201
-      },
       {
         "date": "2026-11-05",
         "close": 7353.73
@@ -164,9 +160,13 @@
       {
         "date": "2026-12-16",
         "close": 6974.0801
+      },
+      {
+        "date": "2026-12-17",
+        "close": 7130.8198
       }
     ],
-    "lastUpdated": "2026-12-17T09:23:56Z"
+    "lastUpdated": "2026-12-17T15:57:10Z"
   },
   "dji": {
     "slug": "dji",
@@ -174,20 +174,16 @@
     "name": "Dow Jones Industrial",
     "assetClass": "index",
     "currency": "USD",
-    "price": 47916.4219,
-    "change": 202.9102,
-    "changePct": 0.4253,
-    "open": 47767.6406,
-    "prevClose": 47713.5117,
-    "dayHigh": 48094.7812,
-    "dayLow": 47513.9688,
+    "price": 48637.5312,
+    "change": 721.1094,
+    "changePct": 1.5049,
+    "open": 48230.2695,
+    "prevClose": 47916.4219,
+    "dayHigh": 48696.8906,
+    "dayLow": 48154.6719,
     "high52w": 54744.3281,
     "low52w": 45057.2812,
     "history1w": [
-      {
-        "date": "2026-12-08",
-        "close": 50738.8008
-      },
       {
         "date": "2026-12-09",
         "close": 50735.1719
@@ -211,13 +207,13 @@
       {
         "date": "2026-12-16",
         "close": 47916.4219
+      },
+      {
+        "date": "2026-12-17",
+        "close": 48637.5312
       }
     ],
     "history1m": [
-      {
-        "date": "2026-11-04",
-        "close": 53356.1211
-      },
       {
         "date": "2026-11-05",
         "close": 51523.0586
@@ -333,9 +329,13 @@
       {
         "date": "2026-12-16",
         "close": 47916.4219
+      },
+      {
+        "date": "2026-12-17",
+        "close": 48637.5312
       }
     ],
-    "lastUpdated": "2026-12-17T09:23:57Z"
+    "lastUpdated": "2026-12-17T15:57:10Z"
   },
   "ixic": {
     "slug": "ixic",
@@ -343,20 +343,16 @@
     "name": "Nasdaq Composite",
     "assetClass": "index",
     "currency": "USD",
-    "price": 23448.5,
-    "change": 342.0703,
-    "changePct": 1.4804,
-    "open": 23349.5293,
-    "prevClose": 23106.4297,
-    "dayHigh": 23543.5195,
-    "dayLow": 23045.1191,
+    "price": 24148.5879,
+    "change": 700.0879,
+    "changePct": 2.9856,
+    "open": 23881.123,
+    "prevClose": 23448.5,
+    "dayHigh": 24179.0586,
+    "dayLow": 23860.5117,
     "high52w": 27722.75,
     "low52w": 20690.25,
     "history1w": [
-      {
-        "date": "2026-12-08",
-        "close": 24026.1094
-      },
       {
         "date": "2026-12-09",
         "close": 24063.3809
@@ -380,13 +376,13 @@
       {
         "date": "2026-12-16",
         "close": 23448.5
+      },
+      {
+        "date": "2026-12-17",
+        "close": 24148.5879
       }
     ],
     "history1m": [
-      {
-        "date": "2026-11-04",
-        "close": 25736.5098
-      },
       {
         "date": "2026-11-05",
         "close": 24315.0
@@ -502,9 +498,13 @@
       {
         "date": "2026-12-16",
         "close": 23448.5
+      },
+      {
+        "date": "2026-12-17",
+        "close": 24148.5879
       }
     ],
-    "lastUpdated": "2026-12-17T09:23:57Z"
+    "lastUpdated": "2026-12-17T15:57:10Z"
   },
   "btc": {
     "slug": "btc",
@@ -512,12 +512,12 @@
     "name": "Bitcoin",
     "assetClass": "crypto",
     "currency": "USD",
-    "price": 44832.6289,
-    "change": 844.0898,
-    "changePct": 1.9189,
+    "price": 45455.8281,
+    "change": 1467.2891,
+    "changePct": 3.3356,
     "open": 43981.7383,
     "prevClose": 43988.5391,
-    "dayHigh": 45267.2383,
+    "dayHigh": 45959.2773,
     "dayLow": 43844.6367,
     "high52w": 97860.6016,
     "low52w": 40863.9297,
@@ -548,7 +548,7 @@
       },
       {
         "date": "2026-12-17",
-        "close": 44832.6289
+        "close": 45455.8281
       }
     ],
     "history1m": [
@@ -670,11 +670,11 @@
       },
       {
         "date": "2026-12-17",
-        "close": 44832.6289
+        "close": 45455.8281
       }
     ],
-    "lastUpdated": "2026-12-17T09:23:57Z",
-    "volume24h": 30742564864.0
+    "lastUpdated": "2026-12-17T15:57:10Z",
+    "volume24h": 31547416576.0
   },
   "eth": {
     "slug": "eth",
@@ -682,12 +682,12 @@
     "name": "Ethereum",
     "assetClass": "crypto",
     "currency": "USD",
-    "price": 1402.98,
-    "change": 44.1406,
-    "changePct": 3.2484,
+    "price": 1464.4301,
+    "change": 105.5907,
+    "changePct": 7.7707,
     "open": 1358.6888,
     "prevClose": 1358.8394,
-    "dayHigh": 1408.9127,
+    "dayHigh": 1481.9448,
     "dayLow": 1354.8904,
     "high52w": 3397.8977,
     "low52w": 1245.5219,
@@ -718,7 +718,7 @@
       },
       {
         "date": "2026-12-17",
-        "close": 1402.98
+        "close": 1464.4301
       }
     ],
     "history1m": [
@@ -840,11 +840,11 @@
       },
       {
         "date": "2026-12-17",
-        "close": 1402.98
+        "close": 1464.4301
       }
     ],
-    "lastUpdated": "2026-12-17T09:23:57Z",
-    "volume24h": 10733039616.0
+    "lastUpdated": "2026-12-17T15:57:10Z",
+    "volume24h": 12552632320.0
   },
   "xau": {
     "slug": "xau",
@@ -852,12 +852,12 @@
     "name": "Gold Futures",
     "assetClass": "commodity",
     "currency": "USD",
-    "price": 3696.7,
-    "change": 57.8999,
-    "changePct": 1.5912,
+    "price": 3689.3999,
+    "change": 50.5999,
+    "changePct": 1.3906,
     "open": 3675.7,
     "prevClose": 3638.8,
-    "dayHigh": 3706.1001,
+    "dayHigh": 3718.2,
     "dayLow": 3671.0,
     "high52w": 5586.2002,
     "low52w": 3425.2,
@@ -888,7 +888,7 @@
       },
       {
         "date": "2026-12-17",
-        "close": 3696.7
+        "close": 3689.3999
       }
     ],
     "history1m": [
@@ -1010,10 +1010,10 @@
       },
       {
         "date": "2026-12-17",
-        "close": 3696.7
+        "close": 3689.3999
       }
     ],
-    "lastUpdated": "2026-12-17T09:23:57Z"
+    "lastUpdated": "2026-12-17T15:57:10Z"
   },
   "cl": {
     "slug": "cl",
@@ -1021,13 +1021,13 @@
     "name": "Crude Oil WTI",
     "assetClass": "commodity",
     "currency": "USD",
-    "price": 79.45,
-    "change": 1.11,
-    "changePct": 1.4169,
+    "price": 80.54,
+    "change": 2.2,
+    "changePct": 2.8083,
     "open": 78.69,
     "prevClose": 78.34,
-    "dayHigh": 80.06,
-    "dayLow": 78.59,
+    "dayHigh": 80.76,
+    "dayLow": 78.14,
     "high52w": 119.48,
     "low52w": 55.2,
     "history1w": [
@@ -1057,7 +1057,7 @@
       },
       {
         "date": "2026-12-17",
-        "close": 79.45
+        "close": 80.54
       }
     ],
     "history1m": [
@@ -1179,10 +1179,10 @@
       },
       {
         "date": "2026-12-17",
-        "close": 79.45
+        "close": 80.54
       }
     ],
-    "lastUpdated": "2026-12-17T09:23:57Z"
+    "lastUpdated": "2026-12-17T15:57:10Z"
   },
   "mntusd": {
     "slug": "mntusd",
@@ -1351,7 +1351,7 @@
         "close": 3639.2809
       }
     ],
-    "lastUpdated": "2026-12-17T09:23:58Z"
+    "lastUpdated": "2026-12-17T15:57:11Z"
   },
   "msetop20": {
     "slug": "msetop20",
@@ -1520,6 +1520,6 @@
         "close": 67687.94
       }
     ],
-    "lastUpdated": "2026-12-17T09:23:58Z"
+    "lastUpdated": "2026-12-17T15:57:11Z"
   }
 }
