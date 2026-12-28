@@ -1,34 +1,4 @@
 {
-  "2026-12-14": {
-    "0": {
-      "video_id": "2693091704461682",
-      "idx": 0,
-      "kind": "market",
-      "at": "10:02"
-    },
-    "err1": {
-      "at": "14:16",
-      "error": "400 Client Error: Bad Request for url: https://rupload.facebook.com/video-upload/v21.0/1118799011153888 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
-    },
-    "1": {
-      "video_id": "2357714411468951",
-      "idx": 1,
-      "kind": "news",
-      "at": "14:31"
-    },
-    "2": {
-      "video_id": "1937250424101654",
-      "idx": 2,
-      "kind": "news",
-      "at": "16:01"
-    },
-    "3": {
-      "video_id": "2241509810075898",
-      "idx": 3,
-      "kind": "news",
-      "at": "19:01"
-    }
-  },
   "2026-12-15": {
     "0": {
       "video_id": "2296508147590928",
@@ -365,6 +335,14 @@
       "idx": 3,
       "kind": "news",
       "at": "19:01"
+    }
+  },
+  "2026-12-28": {
+    "0": {
+      "video_id": "1495758682011508",
+      "idx": 0,
+      "kind": "market",
+      "at": "10:01"
     }
   }
 }
