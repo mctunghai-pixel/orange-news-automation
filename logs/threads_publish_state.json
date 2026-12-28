@@ -3082,9 +3082,11 @@
       "timestamp": "2026-12-28T08:01:35.208101+00:00"
     },
     "20261228:9": {
-      "ok": false,
-      "error": "HEAD status 503",
-      "timestamp": "2026-12-28T09:01:28.712310+00:00"
+      "ok": true,
+      "external_id": "18116989874624508",
+      "error": null,
+      "attempts": 1,
+      "timestamp": "2026-12-28T09:16:04.429792+00:00"
     }
   },
   "schema_version": 1
