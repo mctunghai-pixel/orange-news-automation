@@ -5,20 +5,16 @@
     "name": "S&P 500 Index",
     "assetClass": "index",
     "currency": "USD",
-    "price": 7331.4399,
-    "change": -61.96,
-    "changePct": -0.838,
-    "open": 7397.3198,
-    "prevClose": 7393.3999,
-    "dayHigh": 7401.7002,
-    "dayLow": 7300.6401,
+    "price": 7274.3701,
+    "change": -57.0698,
+    "changePct": -0.7784,
+    "open": 7314.3701,
+    "prevClose": 7331.4399,
+    "dayHigh": 7322.6001,
+    "dayLow": 7274.3701,
     "high52w": 7844.52,
     "low52w": 6316.9102,
     "history1w": [
-      {
-        "date": "2026-12-21",
-        "close": 7349.1602
-      },
       {
         "date": "2026-12-22",
         "close": 7318.0698
@@ -42,13 +38,13 @@
       {
         "date": "2026-12-30",
         "close": 7331.4399
+      },
+      {
+        "date": "2026-12-31",
+        "close": 7274.3701
       }
     ],
     "history1m": [
-      {
-        "date": "2026-11-17",
-        "close": 7340.5298
-      },
       {
         "date": "2026-11-18",
         "close": 7323.6299
@@ -164,9 +160,13 @@
       {
         "date": "2026-12-30",
         "close": 7331.4399
+      },
+      {
+        "date": "2026-12-31",
+        "close": 7274.3701
       }
     ],
-    "lastUpdated": "2026-12-31T07:00:45Z"
+    "lastUpdated": "2026-12-31T15:34:26Z"
   },
   "dji": {
     "slug": "dji",
@@ -174,20 +174,16 @@
     "name": "Dow Jones Industrial",
     "assetClass": "index",
     "currency": "USD",
-    "price": 49962.5117,
-    "change": -493.4297,
-    "changePct": -0.9779,
-    "open": 50448.6602,
-    "prevClose": 50455.9414,
-    "dayHigh": 50495.6914,
-    "dayLow": 49858.8281,
+    "price": 49588.3594,
+    "change": -374.1523,
+    "changePct": -0.7489,
+    "open": 49843.8711,
+    "prevClose": 49962.5117,
+    "dayHigh": 49843.8711,
+    "dayLow": 49588.3594,
     "high52w": 54744.3281,
     "low52w": 45057.2812,
     "history1w": [
-      {
-        "date": "2026-12-21",
-        "close": 49799.8281
-      },
       {
         "date": "2026-12-22",
         "close": 49781.2305
@@ -211,13 +207,13 @@
       {
         "date": "2026-12-30",
         "close": 49962.5117
+      },
+      {
+        "date": "2026-12-31",
+        "close": 49588.3594
       }
     ],
     "history1m": [
-      {
-        "date": "2026-11-17",
-        "close": 50759.4219
-      },
       {
         "date": "2026-11-18",
         "close": 50198.1719
@@ -333,9 +329,13 @@
       {
         "date": "2026-12-30",
         "close": 49962.5117
+      },
+      {
+        "date": "2026-12-31",
+        "close": 49588.3594
       }
     ],
-    "lastUpdated": "2026-12-31T07:00:45Z"
+    "lastUpdated": "2026-12-31T15:34:27Z"
   },
   "ixic": {
     "slug": "ixic",
@@ -343,20 +343,16 @@
     "name": "Nasdaq Composite",
     "assetClass": "index",
     "currency": "USD",
-    "price": 24729.8203,
-    "change": -206.5098,
-    "changePct": -0.8281,
-    "open": 24973.0195,
-    "prevClose": 24936.3301,
-    "dayHigh": 24999.6504,
-    "dayLow": 24565.9199,
+    "price": 24485.5566,
+    "change": -244.2637,
+    "changePct": -0.9877,
+    "open": 24691.8789,
+    "prevClose": 24729.8203,
+    "dayHigh": 24704.3242,
+    "dayLow": 24485.5566,
     "high52w": 27722.75,
     "low52w": 20690.25,
     "history1w": [
-      {
-        "date": "2026-12-21",
-        "close": 25017.2793
-      },
       {
         "date": "2026-12-22",
         "close": 24745.9805
@@ -380,13 +376,13 @@
       {
         "date": "2026-12-30",
         "close": 24729.8203
+      },
+      {
+        "date": "2026-12-31",
+        "close": 24485.5566
       }
     ],
     "history1m": [
-      {
-        "date": "2026-11-17",
-        "close": 24328.3809
-      },
       {
         "date": "2026-11-18",
         "close": 24429.8809
@@ -502,9 +498,13 @@
       {
         "date": "2026-12-30",
         "close": 24729.8203
+      },
+      {
+        "date": "2026-12-31",
+        "close": 24485.5566
       }
     ],
-    "lastUpdated": "2026-12-31T07:00:45Z"
+    "lastUpdated": "2026-12-31T15:34:27Z"
   },
   "btc": {
     "slug": "btc",
@@ -512,20 +512,16 @@
     "name": "Bitcoin",
     "assetClass": "crypto",
     "currency": "USD",
-    "price": 50856.3906,
-    "change": 2823.3125,
-    "changePct": 5.8779,
+    "price": 50248.6602,
+    "change": 310.457,
+    "changePct": 0.6217,
     "open": 49941.1602,
-    "prevClose": 48033.0781,
+    "prevClose": 49938.2031,
     "dayHigh": 51566.5703,
     "dayLow": 49927.2617,
     "high52w": 97860.6016,
     "low52w": 40863.9297,
     "history1w": [
-      {
-        "date": "2026-12-24",
-        "close": 49187.4961
-      },
       {
         "date": "2026-12-25",
         "close": 49856.1289
@@ -547,15 +543,15 @@
         "close": 48033.0781
       },
       {
+        "date": "2026-12-30",
+        "close": 49938.2031
+      },
+      {
         "date": "2026-12-31",
-        "close": 50856.3906
+        "close": 50248.6602
       }
     ],
     "history1m": [
-      {
-        "date": "2026-12-01",
-        "close": 59621.582
-      },
       {
         "date": "2026-12-02",
         "close": 58867.9922
@@ -669,12 +665,16 @@
         "close": 48033.0781
       },
       {
+        "date": "2026-12-30",
+        "close": 49938.2031
+      },
+      {
         "date": "2026-12-31",
-        "close": 50856.3906
+        "close": 50248.6602
       }
     ],
-    "lastUpdated": "2026-12-31T07:00:46Z",
-    "volume24h": 27161651200.0
+    "lastUpdated": "2026-12-31T15:34:27Z",
+    "volume24h": 27686950912.0
   },
   "eth": {
     "slug": "eth",
@@ -682,20 +682,16 @@
     "name": "Ethereum",
     "assetClass": "crypto",
     "currency": "USD",
-    "price": 1639.14,
-    "change": 102.9086,
-    "changePct": 6.6988,
+    "price": 1625.92,
+    "change": 31.3632,
+    "changePct": 1.9669,
     "open": 1594.5442,
-    "prevClose": 1536.2314,
+    "prevClose": 1594.5569,
     "dayHigh": 1654.233,
     "dayLow": 1594.5442,
     "high52w": 3397.8977,
     "low52w": 1245.5219,
     "history1w": [
-      {
-        "date": "2026-12-24",
-        "close": 1559.9957
-      },
       {
         "date": "2026-12-25",
         "close": 1587.8247
@@ -717,15 +713,15 @@
         "close": 1536.2314
       },
       {
+        "date": "2026-12-30",
+        "close": 1594.5569
+      },
+      {
         "date": "2026-12-31",
-        "close": 1639.14
+        "close": 1625.92
       }
     ],
     "history1m": [
-      {
-        "date": "2026-12-01",
-        "close": 1661.6531
-      },
       {
         "date": "2026-12-02",
         "close": 1645.0164
@@ -839,12 +835,16 @@
         "close": 1536.2314
       },
       {
+        "date": "2026-12-30",
+        "close": 1594.5569
+      },
+      {
         "date": "2026-12-31",
-        "close": 1639.14
+        "close": 1625.92
       }
     ],
-    "lastUpdated": "2026-12-31T07:00:46Z",
-    "volume24h": 9451351040.0
+    "lastUpdated": "2026-12-31T15:34:27Z",
+    "volume24h": 9606629376.0
   },
   "xau": {
     "slug": "xau",
@@ -852,9 +852,9 @@
     "name": "Gold Futures",
     "assetClass": "commodity",
     "currency": "USD",
-    "price": 3576.1001,
-    "change": 42.5,
-    "changePct": 1.2027,
+    "price": 3603.2,
+    "change": 69.5999,
+    "changePct": 1.9697,
     "open": 0.0,
     "prevClose": 3533.6001,
     "dayHigh": 0.0,
@@ -888,7 +888,7 @@
       },
       {
         "date": "2026-12-31",
-        "close": 3576.1001
+        "close": 3603.2
       }
     ],
     "history1m": [
@@ -1010,10 +1010,10 @@
       },
       {
         "date": "2026-12-31",
-        "close": 3576.1001
+        "close": 3603.2
       }
     ],
-    "lastUpdated": "2026-12-31T07:00:46Z"
+    "lastUpdated": "2026-12-31T15:34:27Z"
   },
   "cl": {
     "slug": "cl",
@@ -1021,9 +1021,9 @@
     "name": "Crude Oil WTI",
     "assetClass": "commodity",
     "currency": "USD",
-    "price": 79.39,
-    "change": 3.03,
-    "changePct": 3.968,
+    "price": 81.27,
+    "change": 4.91,
+    "changePct": 6.4301,
     "open": 0.0,
     "prevClose": 76.36,
     "dayHigh": 0.0,
@@ -1057,7 +1057,7 @@
       },
       {
         "date": "2026-12-31",
-        "close": 79.39
+        "close": 81.27
       }
     ],
     "history1m": [
@@ -1179,10 +1179,10 @@
       },
       {
         "date": "2026-12-31",
-        "close": 79.39
+        "close": 81.27
       }
     ],
-    "lastUpdated": "2026-12-31T07:00:46Z"
+    "lastUpdated": "2026-12-31T15:34:27Z"
   },
   "mntusd": {
     "slug": "mntusd",
@@ -1351,7 +1351,7 @@
         "close": 3610.3341
       }
     ],
-    "lastUpdated": "2026-12-31T07:00:46Z"
+    "lastUpdated": "2026-12-31T15:34:28Z"
   },
   "msetop20": {
     "slug": "msetop20",
@@ -1520,6 +1520,6 @@
         "close": 70573.22
       }
     ],
-    "lastUpdated": "2026-12-31T07:00:47Z"
+    "lastUpdated": "2026-12-31T15:34:28Z"
   }
 }
