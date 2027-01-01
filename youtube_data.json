@@ -1,14 +1,56 @@
 {
-  "fetched_at_utc": "2027-01-01T09:15:53Z",
-  "fetched_at_mnt": "2027-01-01T17:15:54+0800",
+  "fetched_at_utc": "2027-01-01T17:55:22Z",
+  "fetched_at_mnt": "2027-01-02T01:55:25+0800",
   "channels_processed": 6,
-  "videos_total": 41,
-  "videos_filtered_short": 48,
+  "videos_total": 40,
+  "videos_filtered_short": 50,
   "videos_filtered_denied": 0,
-  "videos_filtered_no_duration": 1,
-  "errors": [],
-  "elapsed_seconds": 1.55,
+  "videos_filtered_no_duration": 0,
+  "errors": [
+    "title_mn gemini-2.5-flash: HTTPError: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:",
+    "title_mn gemini-2.5-flash-lite: HTTPError: 404 Client Error: Not Found for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-lite:gener"
+  ],
+  "elapsed_seconds": 2.97,
   "videos": [
+    {
+      "id": "eVYHVgqdLag",
+      "title": "LIVE: London hosts New Year’s Day parade",
+      "description": "Over 8,000 performers take part in a New Year’s Day parade in central London.\n\n#london #newyear #britain #parade #2027 #live #Reuters #News\n\nKeep up with the latest news from around the world: https://www.reuters.com/",
+      "channel_id": "UChqUTb7kYRX8-EiaN3XFrSQ",
+      "channel_title": "Reuters",
+      "published_at": "2027-01-01T17:03:06+00:00",
+      "thumbnail_url": "https://i2.ytimg.com/vi/eVYHVgqdLag/hqdefault.jpg",
+      "watch_url": "https://www.youtube.com/watch?v=eVYHVgqdLag",
+      "duration_seconds": 6543,
+      "duration_iso": "PT1H49M3S",
+      "mongolia_relevant": false
+    },
+    {
+      "id": "VG0fPhZuO0w",
+      "title": "Canada tariffs, British tobacco ban and AI hacks  | Reuters World News",
+      "description": "A Trump-appointed federal commission approved several DC makeover projects in a marathon New Year's Eve meeting, days before Democrats take control of Congress. The US raised tariffs on Canadian cars and auto parts to 35%, Britain's ban on tobacco sales to anyone born on or after January 1, 2009 took effect, and Iran said it is ready for renewed war as Trump weighs resuming strikes.\n#News #Reuters #Newsfeed \n\nRead the story here: \n\n👉 Subscribe: https://reut.rs/4b8fRGn\n\nKeep up with the latest news from around the world: https://www.reuters.com/\nFollow Reuters on Facebook: https://www.facebook.com/Reuters\nFollow Reuters on X: https://twitter.com/Reuters\nFollow Reuters on Instagram: https://www.instagram.com/reuters/?hl=en",
+      "channel_id": "UChqUTb7kYRX8-EiaN3XFrSQ",
+      "channel_title": "Reuters",
+      "published_at": "2027-01-01T15:18:41+00:00",
+      "thumbnail_url": "https://i3.ytimg.com/vi/VG0fPhZuO0w/hqdefault.jpg",
+      "watch_url": "https://www.youtube.com/watch?v=VG0fPhZuO0w",
+      "duration_seconds": 637,
+      "duration_iso": "PT10M37S",
+      "mongolia_relevant": false
+    },
+    {
+      "id": "RBGVy7F2AhA",
+      "title": "LIVE: Pope Leo leads Mass on World Day of Peace",
+      "description": "Pope Leo leads Mass on World Day of Peace, on the first day of 2027, in Vatican City.\n\n#popeleo #newyear #2027 #worlddayofpeace #live #Reuters #News \n\nKeep up with the latest news from around the world: https://www.reuters.com/",
+      "channel_id": "UChqUTb7kYRX8-EiaN3XFrSQ",
+      "channel_title": "Reuters",
+      "published_at": "2027-01-01T10:58:13+00:00",
+      "thumbnail_url": "https://i3.ytimg.com/vi/RBGVy7F2AhA/hqdefault.jpg",
+      "watch_url": "https://www.youtube.com/watch?v=RBGVy7F2AhA",
+      "duration_seconds": 7432,
+      "duration_iso": "PT2H3M52S",
+      "mongolia_relevant": false
+    },
     {
       "id": "BQQMzZz9p-w",
       "title": "LIVE: Thousands celebrate New Year's Eve in Times Square",
@@ -134,48 +176,6 @@
       "duration_iso": "PT48M",
       "mongolia_relevant": false,
       "title_mn": "LIVE: Сөүл хот Lotte World Tower-т 2027 оныг угтлаа"
-    },
-    {
-      "id": "7flBdWW0m9o",
-      "title": "LIVE: Mayor of LA provides updates on upcoming storm",
-      "description": "Los Angeles Mayor Nithya Raman will join city leaders to provide updates on city preparations in anticipation of the upcoming storm.\n \n#LA #NYE #storm #nithyaraman \n\nKeep up with the latest news from around the world: https://www.reuters.com/",
-      "channel_id": "UChqUTb7kYRX8-EiaN3XFrSQ",
-      "channel_title": "Reuters",
-      "published_at": "2026-12-31T18:58:17+00:00",
-      "thumbnail_url": "https://i4.ytimg.com/vi/7flBdWW0m9o/hqdefault.jpg",
-      "watch_url": "https://www.youtube.com/watch?v=7flBdWW0m9o",
-      "duration_seconds": 1422,
-      "duration_iso": "PT23M42S",
-      "mongolia_relevant": false,
-      "title_mn": "LIVE: Лос-Анжелес хотын захирагч шуурхай мэдээлэл өгч байна"
-    },
-    {
-      "id": "oZIyHNnpFSs",
-      "title": "LIVE: Beijing rings in New Year with bell-ringing and drum ceremony",
-      "description": "Beijing rings in New Year with bell-ringing ceremony, countdown performance and augmented reality show at the Great Wall.\n\n#beijing #newyear #nye #china #2027 #live #Reuters #News\n\nKeep up with the latest news from around the world: https://www.reuters.com/",
-      "channel_id": "UChqUTb7kYRX8-EiaN3XFrSQ",
-      "channel_title": "Reuters",
-      "published_at": "2026-12-31T18:48:20+00:00",
-      "thumbnail_url": "https://i4.ytimg.com/vi/oZIyHNnpFSs/hqdefault.jpg",
-      "watch_url": "https://www.youtube.com/watch?v=oZIyHNnpFSs",
-      "duration_seconds": 1783,
-      "duration_iso": "PT29M43S",
-      "mongolia_relevant": false,
-      "title_mn": "LIVE: Бээжин хот шинэ оныг хонх, хэнгэргийн ёслолоор угтлаа"
-    },
-    {
-      "id": "kK0lwRis5Uk",
-      "title": "LIVE: Taiwan rings in the new year",
-      "description": "Taiwan celebrates the arrival of 2027 with fireworks at Taipei 101 Tower.\n \n#nye #taiwan #newyearseve #taipei #celebration\n\nKeep up with the latest news from around the world: https://www.reuters.com/",
-      "channel_id": "UChqUTb7kYRX8-EiaN3XFrSQ",
-      "channel_title": "Reuters",
-      "published_at": "2026-12-31T18:26:36+00:00",
-      "thumbnail_url": "https://i4.ytimg.com/vi/kK0lwRis5Uk/hqdefault.jpg",
-      "watch_url": "https://www.youtube.com/watch?v=kK0lwRis5Uk",
-      "duration_seconds": 698,
-      "duration_iso": "PT11M38S",
-      "mongolia_relevant": false,
-      "title_mn": "LIVE: Тайвань шинэ оныг угтаж байна"
     },
     {
       "id": "0Kie_HsBPE0",
@@ -414,20 +414,6 @@
       "duration_iso": "PT8M31S",
       "mongolia_relevant": false,
       "title_mn": "Амазон хүргэлтийн үнээ нэмэх болсон шалтгаан"
-    },
-    {
-      "id": "c6D5CBmrJ58",
-      "title": "Why It’s So Hard To Fix Air Travel In The U.S.",
-      "description": "In November, the U.S. experienced a nationwide air traffic control communications outage that grounded flights, which exposed long long-standing vulnerabilities in an aging system. At the same time, air travel is at record levels, adding pressure to crowded airports and overworked controllers as airline costs rise and fares climb — creating turbulent conditions for travelers, but also opportunities to modernize and improve. CNBC’s Leslie Josephs and Phil LeBeau explore how these issues are going to be resolved and what to expect for the future of air travel.\n\nChapters:\n0:00 - Introduction\n1:00 - Flying on yesterday’s technology\n3:33 - Congested Airspace\n6:06 - Airport challenges\n8:51 - The premium experience\n12:27 - Rising Costs\n\nReporters: Leslie Josephs, Phil LeBeau\nProduced and Edited by: Erin Black\nSenior Field Producer: Meghan Reeder\nSenior Managing Producer: Tala Hadavi\nAnimations: Emily Park, Jason Reginato\n\n» Subscribe to CNBC: https://cnb.cx/SubscribeCNBC \n» Subscribe to CNBC TV: https://cnb.cx/SubscribeCNBCtelevision  \n\nAbout CNBC: From 'Wall Street' to 'Main Street' to award winning original documentaries and Reality TV series, CNBC has you covered. Experience special sneak peeks of your favorite shows, exclusive video and more. \n\nConnect with CNBC News Online \nGet the latest news: https://www.cnbc.com/ \nFollow CNBC on LinkedIn: https://cnb.cx/LinkedInCNBC \nFollow CNBC News on Instagram: https://cnb.cx/InstagramCNBC \nFollow CNBC News on Facebook: https://cnb.cx/LikeCNBC \nFollow CNBC on Threads: https://cnb.cx/threads \nFollow CNBC News on X: https://cnb.cx/FollowCNBC \nFollow CNBC on WhatsApp: https://cnb.cx/WhatsAppCNBC \n\n#cnbc \n\nWhy It’s So Hard To Fix Air Travel In The U.S.",
-      "channel_id": "UCvJJ_dzjViJCoLf5uKUTwoA",
-      "channel_title": "CNBC",
-      "published_at": "2026-12-16T15:00:36+00:00",
-      "thumbnail_url": "https://i4.ytimg.com/vi/c6D5CBmrJ58/hqdefault.jpg",
-      "watch_url": "https://www.youtube.com/watch?v=c6D5CBmrJ58",
-      "duration_seconds": 873,
-      "duration_iso": "PT14M33S",
-      "mongolia_relevant": false,
-      "title_mn": "АНУ-ын иргэний нисэхийн салбарын тулгамдсан асуудлууд"
     },
     {
       "id": "pJ1ZWzD8IBQ",
